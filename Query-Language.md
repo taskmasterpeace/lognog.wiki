@@ -2,6 +2,8 @@
 
 > **Your Data, Your Way** - A powerful Splunk-like DSL for log analysis
 
+![Query Interface](images/02-search-query.png)
+
 The LogNog Query Language is a powerful, intuitive Domain Specific Language (DSL) inspired by Splunk. It provides a simple yet expressive syntax for searching, filtering, and analyzing logs in real-time.
 
 ---

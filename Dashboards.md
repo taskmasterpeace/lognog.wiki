@@ -2,6 +2,8 @@
 
 Build custom visualizations to monitor your infrastructure.
 
+![Dashboards](images/03-dashboards.png)
+
 ---
 
 ## Creating a Dashboard

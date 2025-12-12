@@ -19,6 +19,8 @@
 
 ## What is LogNog?
 
+![LogNog Search Interface](images/01-search.png)
+
 LogNog is a **100% open-source, self-hosted** log management platform. Think Splunk, but:
 - Free forever (MIT license)
 - Runs entirely on your hardware

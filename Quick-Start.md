@@ -55,6 +55,8 @@ curl -X POST http://localhost:4000/api/ingest/agent \
 
 ## Your First Search
 
+![Search Interface](images/02-search-query.png)
+
 In the search bar, try:
 
 ```
@@ -72,6 +74,8 @@ This counts logs per host. See [Query Language](Query-Language) for more.
 ---
 
 ## Create Your First Alert
+
+![Alerts Page](images/04-alerts.png)
 
 1. Go to **Alerts** page
 2. Click **New Alert**
